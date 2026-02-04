@@ -1,0 +1,91 @@
+/* BODY */
+body {
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #f3b5c8;
+  font-family: Arial, sans-serif;
+  overflow: hidden;
+}
+
+/* CARD */
+.card {
+  background: white;
+  padding: 40px 30px;
+  border-radius: 18px;
+  box-shadow: 0 12px 35px rgba(0,0,0,0.25);
+  text-align: center;
+  width: 340px;
+  position: relative;
+}
+
+/* QUESTION TEXT */
+.card h1 {
+  font-family: 'Dancing Script', cursive;
+  font-size: 32px;
+  margin-bottom: 35px;
+  color: #333;
+}
+
+/* BUTTONS CONTAINER */
+.buttons {
+  display: flex;
+  justify-content: center;
+  gap: 50px; /* space between YES and NO */
+  position: relative;
+}
+
+/* BUTTON COMMON */
+button {
+  padding: 12px 35px;
+  border: none;
+  border-radius: 10px;
+  font-size: 18px;
+  cursor: pointer;
+  font-family: 'Dancing Script', cursive;
+  z-index: 1;
+}
+
+/* YES BUTTON */
+#yes {
+  background: #e6396b;
+  color: white;
+  position: relative;
+ right: 20%;
+  top: 50%;
+}
+
+/* NO BUTTON */
+#no {
+  background: white;
+  border: 2px solid #ccc;
+  position: fixed; /* important: relative to screen */
+  left: 45%;
+  top: 54%;
+  transform: translate(90px, 0); /* start next to YES */
+}
+
+/* RESULT CARD */
+#result {
+  display: none;
+}
+
+#result h1 {
+  font-family: 'Dancing Script', cursive;
+  font-size: 36px;
+  margin-bottom: 10px;
+}
+
+.sub {
+  font-size: 16px;
+  color: #666;
+  margin: 10px 0;
+}
+
+.gif {
+  width: 230px;
+  border-radius: 16px;
+  margin: 15px 0;
+}

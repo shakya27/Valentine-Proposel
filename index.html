@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Valentine Proposal 💖</title>
+<link rel="stylesheet" href="style.css">
+<script src="script.js"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- Dancing Script Font -->
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<!-- PROPOSAL CARD -->
+<div class="card" id="proposal">
+  <h1>Aashi,Will you be my Valentine?</h1>
+  <div class="buttons">
+    <button id="yes">Yes</button>
+    <button id="no">No</button>
+  </div>
+</div>
+
+<!-- RESULT CARD -->
+<div class="card" id="result">
+  <h1>💖 YAY!!! 💖</h1>
+  <div class="sub">I knew it, You love me 🥹</div>
+  <!-- <img class="gif" src="https://media.giphy.com/media/3oriO0OEd9QIDdllqo/giphy.gif"> -->
+  <img class="gif" src="https://media.tenor.com/vAVuThNDgK4AAAAm/cheriuzzina.webp">
+  <div class="sub">I love you so much my cute little panda 🐼</div>
+</div>
+
+<!-- SCRIPT -->
+<script>
+const noBtn = document.getElementById("no");
+const yesBtn = document.getElementById("yes");
+const proposal = document.getElementById("proposal");
+const result = document.getElementById("result");
+
+// NO BUTTON RUNAWAY
+noBtn.addEventListener("mouseover", () => {
+  const padding = 20; // edge se door
+
+  // calculate max position
+  const maxX = window.innerWidth - noBtn.offsetWidth - padding;
+  const maxY = window.innerHeight - noBtn.offsetHeight - padding;
+
+  const x = Math.random() * maxX;
+  const y = Math.random() * maxY;
+
+  noBtn.style.left = x + "px";
+  noBtn.style.top = y + "px";
+});
+
+// YES BUTTON CLICK
+yesBtn.addEventListener("click", () => {
+  proposal.style.display = "none";
+  noBtn.style.display = "none"; // hide NO button
+  result.style.display = "block";
+});
+</script>
+
+</body>
+</html>
